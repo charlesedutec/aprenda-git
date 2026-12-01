@@ -16,4 +16,4 @@ cultura grega, romana entre outras.
 
 ## Link do Perfil
 
-[Vitor_Manoel][https://github.com/vitormanoeldal-ctrl/aprenda-git.git]
+[Vitor_Manoel][https://github.com/vitormanoeldal-ctrl]
