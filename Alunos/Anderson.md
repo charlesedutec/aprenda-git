@@ -1,18 +1,19 @@
 # Seu Nome
-Anderson
+Anderson Arthur Souza Nogueira
 
 ## Curso
-
-TI para web 2026
+Tecnico Informatica para web
+Seu curso no Senai
 
 ## Interesses
-
-- Pessoais: Jogar Roblox
-
+Jogos Eletronicos
+- Algumas coisas que você gosta
+Jogos Eletronicos e amendoim
 ## Projetos
 
--No momento sem ideias
+- [Meu Projeto](Link do GitHub) Breve Descrição. Se não houver link basta contar o que você fez !
 
 ## Link do Perfil
 
-jeremiastheunholer-cell
+[Seu Nome](Link do GitHub)
+Anderson Arthur Souza Nogueira
